@@ -1,0 +1,17 @@
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\bin\Debug\net9.0-windows\WordQuiz.exe
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\bin\Debug\net9.0-windows\WordQuiz.deps.json
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\bin\Debug\net9.0-windows\WordQuiz.runtimeconfig.json
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\bin\Debug\net9.0-windows\WordQuiz.dll
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\bin\Debug\net9.0-windows\WordQuiz.pdb
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.Form1.resources
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.csproj.GenerateResource.cache
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.AssemblyInfoInputs.cache
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.AssemblyInfo.cs
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.csproj.CoreCompileInputs.cache
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.sourcelink.json
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.dll
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\refint\WordQuiz.dll
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.pdb
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\WordQuiz.genruntimeconfig.cache
+C:\Users\HERO20250804\Source\Repos\WordQuiz1224\obj\Debug\net9.0-windows\ref\WordQuiz.dll
